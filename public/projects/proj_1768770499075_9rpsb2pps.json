@@ -1,0 +1,43 @@
+{
+  "project": {
+    "id": "proj_1768770499075_9rpsb2pps",
+    "name": "TenImageTest - New",
+    "description": "Based on TenImageTest",
+    "createdAt": "2026-01-18T21:08:19.075Z",
+    "lastModified": "2026-01-18T21:08:19.075Z",
+    "templateId": "2026-tenimagetest",
+    "supabaseConfig": null,
+    "imageDatasetConfig": {
+      "enabled": true,
+      "huggingFaceToken": "",
+      "datasetName": "",
+      "supabaseUrl": "",
+      "supabaseKey": ""
+    }
+  },
+  "surveyConfig": {
+    "title": "TenImageTest - New",
+    "description": "This survey helps us understand user preferences and opinions.",
+    "logo": "",
+    "logoPosition": "right",
+    "settings": {
+      "showQuestionNumbers": "off",
+      "showProgressBar": "aboveheader",
+      "progressBarType": "questions",
+      "autoGrowComment": true,
+      "showPreviewBeforeComplete": "showAllQuestions"
+    },
+    "images": [],
+    "pages": [
+      {
+        "name": "page1",
+        "title": "Survey Questions",
+        "description": "Please answer the following questions.",
+        "elements": []
+      }
+    ]
+  },
+  "supabaseConfig": null,
+  "savedAt": "2026-01-18T21:08:19.078Z",
+  "version": "2.0"
+}
